@@ -1226,8 +1226,8 @@ function broadcastRoom(roomId, payload) {
       activeFilter = filter;
       const grid = document.getElementById('repos-grid'), emptyCyber = document.getElementById('cyber-empty-state');
       if (!grid) return;
-      if (filter === 'cybersecurity') { grid.innerHTML = ''; emptyCyber?.classList.remove('hidden'); return; }
-      emptyCyber?.classList.add('hidden');
+      // Cybersecurity department: show categorized repos (e.g. Argus) below the ICSS labs banner
+      if (filter === 'cybersecurity') { emptyCyber?.classList.remove('hidden'); } else { emptyCyber?.classList.add('hidden'); }
       const filtered = filter === 'all' ? repositories : repositories.filter((r) => r.category === filter);
       grid.innerHTML = filtered.map((p) => `
         <article class="bento-card rounded-3xl p-6 flex flex-col justify-between" data-cursor-text="INSPECT">
