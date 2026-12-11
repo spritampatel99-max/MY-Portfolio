@@ -1,28 +1,10 @@
-# OS / editor
+# OS
 .DS_Store
 Thumbs.db
-desktop.ini
+Desktop.ini
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *~
-
-# Node / build artifacts
-node_modules/
-npm-debug.log*
-.npm/
-dist/
-.cache/
-
-# Local scratch copies
-index.new.html
-index.final.html
-*.bak
-*.tmp
-
-# Secrets
-.env
-.env.*
-!.env.example
-
-# Tailwind source is kept; generated CSS is committed for zero-build deploys
