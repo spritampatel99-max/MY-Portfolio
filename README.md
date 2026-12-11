@@ -1,42 +1,65 @@
 # Pritam Patel — Portfolio
 
-**Live site:** [pritam-patel-portfolio.vercel.app](https://pritam-patel-portfolio.vercel.app)
+Personal portfolio for **Pritam Patel** — BCA student at Manipal University Jaipur focused on **cybersecurity, digital forensics and frontend engineering**.
 
-Personal portfolio of **Pritam Patel** — Cybersecurity, Digital Forensics & Frontend Development.
+Live: **https://pritam-patel-portfolio.vercel.app/**
 
-Delhi, India · BCA student at Manipal University Jaipur · Cybersecurity & Digital Forensics training at ICSS (Indian Cybersecurity Studies) · Open to internships.
+## Stack
 
-## About this site
+- Static HTML + hand-written CSS (`assets/css/styles.css`) and vanilla JS (`assets/js/app.js`)
+- Tailwind utilities compiled at build time into `assets/css/tailwind.css` (no CDN runtime)
+- GSAP, three.js, Lucide and jsPDF loaded from CDN with `defer`
+- Google Fonts: Syne, Plus Jakarta Sans, JetBrains Mono
 
-A single-file, immersive portfolio experience built with HTML, CSS and JavaScript — no framework, no build step. It presents:
+## Structure
 
-- **Origin & Story** — background, education and goals
-- **Security** — cybersecurity/digital forensics learning track, ICSS Cyber Range labs, tools explored
-- **Frontend** — interactive design showcases (including an interactive UNO Arena UI preview)
-- **Projects** — live GitHub repository showcase with live/demo links
-- **Education & Resume** — academic timeline and ATS-friendly CV
-- **Contact** — get in touch about internships and collaborations
-
-## Tech
-
-- Single `index.html` — semantic HTML5, modern CSS (custom properties, animations) and vanilla JavaScript
-- Canvas particle/CRT effects, animated counters and a terminal widget
-- Deployed on [Vercel](https://pritam-patel-portfolio.vercel.app)
-
-## Run locally
-
-```bash
-git clone https://github.com/spritampatel99-max/MY-Portfolio.git
-cd MY-Portfolio
-# open index.html in your browser, or serve it:
-python -m http.server 8000
-# then visit http://localhost:8000
+```
+index.html                  Main single-page site
+404.html                    Themed not-found page
+assets/css/styles.css       Custom design system and effects
+assets/css/tailwind.css     Compiled Tailwind utilities (committed)
+assets/css/tailwind.input.css  Tailwind source directives
+assets/js/app.js            All site behaviour
+assets/img/                 Optimised portrait, OG image, icons
+assets/favicon.svg          Favicon
+manifest.webmanifest        PWA metadata
+robots.txt / sitemap.xml    Crawler metadata
 ```
 
-## More projects
+## Local development
 
-See my [GitHub profile](https://github.com/spritampatel99-max) — full-stack web apps (Django + Next.js), Android (Kotlin), AI assistants and browser games.
+```bash
+# any static server works
+npx serve .
+# or
+python -m http.server 8080
+```
+
+Rebuild Tailwind after changing markup or utility classes:
+
+```bash
+npx --yes tailwindcss@3.4.17 -c tailwind.config.js -i assets/css/tailwind.input.css -o assets/css/tailwind.css --minify
+```
+
+## Deploy
+
+- **Vercel** — primary deployment, auto-detected as a static site (no build step).
+- **GitHub Pages** — `.github/workflows/deploy.yml` publishes the repository on every push to `main`. Set **Settings → Pages → Source** to **GitHub Actions** once.
+
+## Accessibility & performance notes
+
+- Skip link, landmarks, dialog roles, focus-visible rings, focus trap and Escape handling
+- `prefers-reduced-motion` disables decorative canvases and animations
+- Responsive `picture` portrait (WebP + JPEG, ~18–40 KB) with explicit dimensions
+- Content-visibility on off-screen sections; matrix rain only starts on request
+- No inline base64 assets; total first-load payload is roughly 250 KB excluding fonts
+
+## Content notes
+
+- Project list mirrors the 13 public repositories on the GitHub profile.
+- ICSS Cyber Range labs are authorised, isolated learning exercises.
+- Contact form composes a `mailto:` message after validation; no third-party form service is used.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Code is released under the [MIT License](LICENSE). Written content and personal images remain © Pritam Patel — please do not reuse the portrait or personal copy.
