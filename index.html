@@ -388,7 +388,7 @@
         <a href="#about" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="ABOUT">About Me</a>
         <a href="#cybersecurity" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="SECURITY">Cybersecurity</a>
         <a href="#frontend" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="CRAFT">Frontend Design</a>
-        <a href="#projects" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="14 REPOS">Projects</a>
+        <a href="#projects" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="15 REPOS">Projects</a>
         <a href="#education" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="TIMELINE">Education</a>
         <a href="#resume" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="PDF">Resume</a>
         <a href="#contact" class="magnetic-btn px-2.5 py-1.5 rounded-full hover:text-white transition" data-cursor-text="CONNECT">Contact</a>
@@ -424,7 +424,7 @@
       <a href="#about" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">About Me</a>
       <a href="#cybersecurity" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Cybersecurity</a>
       <a href="#frontend" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Frontend Design</a>
-      <a href="#projects" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Projects (13)</a>
+      <a href="#projects" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Projects (14)</a>
       <a href="#education" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Education</a>
       <a href="#resume" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Resume &amp; PDF</a>
       <a href="#contact" class="mobile-link px-3 py-2 rounded-xl hover:bg-white/10">Contact</a>
@@ -797,7 +797,7 @@ function broadcastRoom(roomId, payload) {
       <div id="cyber-empty-state" class="hidden bento-card rounded-3xl p-8 text-center mb-8">
         <i data-lucide="shield-check" class="w-8 h-8 text-emerald-400 mx-auto mb-3"></i>
         <h3 class="text-xl font-bold text-white">21 Completed ICSS Cyber Range Labs</h3>
-        <p class="text-xs sm:text-sm text-zinc-400 max-w-xl mx-auto mt-2">While my 14 public GitHub repositories — including Argus, my AI pentesting toolkit for authorized testing, and CityPulse, a Django + Next.js smart-city platform — cover AI, frontend, Android, cybersecurity and web apps, I have completed 21 authorized hands-on labs in the ICSS Cyber Range (Hydra, Linux PrivEsc, Metasploitable 2, MySQL/Web/SMB/SMTP/FTP/DNS/NFS/SSH Enumeration, WordPress Pentesting, XSS, SQLi, File Upload, John the Ripper, SMB Relay, Storefront Takeover, and Disk Image Triage).</p>
+        <p class="text-xs sm:text-sm text-zinc-400 max-w-xl mx-auto mt-2">While my 15 public GitHub repositories — including Argus, my AI pentesting toolkit for authorized testing, and CityPulse, a Django + Next.js smart-city platform — cover AI, frontend, Android, cybersecurity and web apps, I have completed 21 authorized hands-on labs in the ICSS Cyber Range (Hydra, Linux PrivEsc, Metasploitable 2, MySQL/Web/SMB/SMTP/FTP/DNS/NFS/SSH Enumeration, WordPress Pentesting, XSS, SQLi, File Upload, John the Ripper, SMB Relay, Storefront Takeover, and Disk Image Triage).</p>
         <a href="#cybersecurity" class="inline-block mt-4 px-5 py-2 rounded-full text-xs font-semibold pro-cta">View 21 Completed Labs ↑</a>
       </div>
 
@@ -1212,9 +1212,10 @@ function broadcastRoom(roomId, payload) {
       { id: 'hand-flappy-bird', name: 'Hand Flappy Bird', category: 'other', categoryLabel: 'Gaming | Gestures', status: 'Experimental', desc: 'Lightweight browser-based Flappy Bird demonstration exploring alternative hand-gesture interaction methods in a simple HTML gaming experience.', tech: ['HTML5', 'Browser Interaction'], repo: 'https://github.com/spritampatel99-max/hand-flappy-bird', live: null, stars: null },
       { id: 'todo-app', name: 'To-Do App', category: 'frontend', categoryLabel: 'Frontend | JS', status: 'Completed', desc: 'Lightweight task management app with add, complete, and delete actions, progress statistics, local storage persistence, dark mode, and CSS animations.', tech: ['HTML5', 'CSS3', 'Vanilla JS'], repo: 'https://github.com/spritampatel99-max/todo-app', live: null, stars: null },
       { id: 'CityPulse', name: 'CityPulse', category: 'web', categoryLabel: 'Web | Django + Next.js', status: 'Active Dev', desc: 'Smart City Information & Management Platform — multi-city Django REST backend + Next.js dashboard with weather, AQI, maps, transport, citizen complaints and emergency directory, built on an honest data-freshness policy: simulated data is never shown as live.', tech: ['Django', 'Next.js', 'TypeScript', 'MySQL', 'Redis'], repo: 'https://github.com/spritampatel99-max/CityPulse', live: null, stars: null },
-      { id: 'argus', name: 'Argus', category: 'cybersecurity', categoryLabel: 'Cybersecurity | AI Agent', status: 'Active Dev', desc: 'Pentesting toolkit for AI agents — gives an AI assistant hands for authorized security testing: running tools, sending web requests, driving a browser, and keeping evidence & notes in one place. Authorized systems only.', tech: ['Python', 'AI Agents', 'Security Tools', 'Browser Automation'], repo: 'https://github.com/spritampatel99-max/argus', live: null, stars: null },
+      { id: 'argus', name: 'Argus', category: 'cybersecurity', categoryLabel: 'Cybersecurity | AI Agent', status: 'Active Dev • CI Green', desc: 'Pentesting toolkit for AI agents — five coordinated specialist agents (ATHENA, HERMES, ECHO, VIGIL, VANGUARD) under scope & approval guard-rails: scans, web/API probes, auth & privesc checks, hash-chained audit evidence and Markdown/HTML/SARIF reports. Works with any LLM (Claude Code, Codex, Gemini, OpenCode) or fully offline. 169 tests, CI green on Ubuntu + Windows. Authorized systems only.', tech: ['Python', 'Multi-Agent Orchestration', 'Security Tools', 'Evidence & SARIF Reports', 'Any-LLM (Claude/Codex/Gemini/OpenCode)'], repo: 'https://github.com/spritampatel99-max/argus', live: null, stars: null },
       { id: 'MY-Portfolio', name: 'This Portfolio', category: 'frontend', categoryLabel: 'Frontend | Single-File', status: 'Live', desc: 'My personal portfolio — this very site: a single-file HTML/CSS/JS experience covering cybersecurity, digital forensics, projects and education. No framework, no build step.', tech: ['HTML5', 'CSS3', 'JavaScript', 'Vercel'], repo: 'https://github.com/spritampatel99-max/MY-Portfolio', live: 'https://pritam-patel-portfolio.vercel.app', stars: null },
       { id: 'dev-suite', name: 'Dev Suite', category: 'web', categoryLabel: 'Full-Stack Suite | Next.js', status: 'Local App', desc: 'Dev Suite — one Next.js app combining three tools: Internship Tracker (applications, interviews & follow-ups), OSS Pulse (GitHub contribution dashboard), and a zero-config mock REST/GraphQL server with admin UI. One localhost:3000.', tech: ['Next.js', 'API Routes', 'GitHub API', 'Mock Server'], repo: 'https://github.com/spritampatel99-max/dev-suite', live: null, stars: null },
+      { id: 'ForensiX', name: 'ForensiX', category: 'cybersecurity', categoryLabel: 'Digital Forensics | Python', status: 'Active Dev', desc: 'Local-first digital forensics investigation platform — evidence vault with hashing, metadata extraction, timelines, chain of custody and forensic reports (Windows, Streamlit + SQLite).', tech: ['Python', 'Streamlit', 'SQLite', 'Digital Forensics'], repo: 'https://github.com/spritampatel99-max/ForensiX', live: null, stars: null },
     ];
     let activeFilter = 'all';
 
@@ -1229,7 +1230,7 @@ function broadcastRoom(roomId, payload) {
           if (statusEl) statusEl.textContent = `Live GitHub Sync Active • ${data.length} Public Repositories`;
           renderProjects(activeFilter);
         }
-      } catch (_) { if (statusEl) statusEl.textContent = '14 Verified Public Repositories • github.com/spritampatel99-max'; }
+      } catch (_) { if (statusEl) statusEl.textContent = '15 Verified Public Repositories • github.com/spritampatel99-max'; }
     }
 
     function renderProjects(filter = 'all') {
